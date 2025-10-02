@@ -1,0 +1,16 @@
+# Python
+env/
+__pycache__/
+*.pyc
+db.sqlite3
+
+# Node / React
+node_modules/
+dist/
+
+# Environment
+.env
+
+# Logs
+*.log
+

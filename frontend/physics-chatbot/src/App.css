@@ -1,0 +1,22 @@
+.site-root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #8e8b8b;
+  color: #000;
+}
+
+/* main layout: sidebar + chat */
+.main-layout {
+  display: flex;
+  flex: 1;
+  min-height: calc(100vh - 60px); /* subtract header height */
+}
+
+.site-main {
+  flex: 1;
+  padding: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+}
